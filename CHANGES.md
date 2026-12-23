@@ -1,3 +1,11 @@
+## 11.4.0
+
+* `Contact` gains `school_change_requested` (`School_Change_Requested__c`, text),
+  the school an instructor asked to move to from their Accounts profile while
+  Customer Experience reviews the request. Blank otherwise. Requires the field to
+  exist on Contact **and to be readable by the integration user** in production
+  and sandbox: ActiveForce selects every declared field on every `Contact` query.
+
 ## 11.3.0
 
 * `School` gains `assignable_integrated` (`Assignable_Integrated__c`, checkbox)
